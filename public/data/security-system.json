@@ -1,0 +1,133 @@
+{
+  "cameras": [
+    {
+      "id": "wyze-cam-v4",
+      "name": "Wyze Cam v4",
+      "description": "The clearest Wyze Cam ever made.",
+      "image": "/assets/data/wyze-cam-v4.png",
+      "badge": { "type": "save", "value": "22%" },
+      "colors": [
+        { "name": "White", "image": "/assets/data/wyze-cam-v4-white.png" },
+        { "name": "Grey", "image": "/assets/data/wyze-cam-v4-gray.png" },
+        { "name": "Black", "image": "/assets/data/wyze-cam-v4-black.png" }
+      ],
+      "originalPrice": 35.98,
+      "salePrice": 27.98,
+      "currency": "USD",
+      "defaultQuantity": 0
+    },
+    {
+      "id": "wyze-cam-pan-v3",
+      "name": "Wyze Cam Pan v3",
+      "description": "360° pan and 180° tilt security camera.",
+      "image": "/assets/data/wyze-cam-pan-v3.png",
+      "badge": { "type": "save", "value": "12%" },
+      "colors": [
+        { "name": "White", "image": "/assets/data/wyze-cam-pan-v3-white.png" },
+        { "name": "Black", "image": "/assets/data/wyze-cam-pan-v3-black.png" }
+      ],
+      "originalPrice": 39.98,
+      "salePrice": 34.98,
+      "currency": "USD",
+      "defaultQuantity": 0
+    },
+    {
+      "id": "wyze-cam-floodlight-v2",
+      "name": "Wyze Cam Floodlight v2",
+      "description": "2K floodlight camera with a 160° wide-angle view for your garage.",
+      "image": "/assets/data/wyze-cam-floodlight-v2.png",
+      "badge": { "type": "save", "value": "22%" },
+      "colors": [
+        { "name": "White", "image": "/assets/data/wyze-cam-floodlight-v2-white.png" },
+        { "name": "Black", "image": "/assets/data/wyze-cam-floodlight-v2-black.png" }
+      ],
+      "originalPrice": 89.98,
+      "salePrice": 69.98,
+      "currency": "USD",
+      "defaultQuantity": 0
+    },
+    {
+      "id": "wyze-duo-cam-doorbell",
+      "name": "Wyze Duo Cam Doorbell",
+      "description": "Two cameras. Two views. Double the porch protection.",
+      "image": "/assets/data/wyze-duo-cam-doorbell.png",
+      "badge": null,
+      "colors": [],
+      "originalPrice": 69.98,
+      "salePrice": null,
+      "currency": "USD",
+      "defaultQuantity": 0
+    },
+    {
+      "id": "wyze-battery-cam-pro",
+      "name": "Wyze Battery Cam Pro",
+      "description": "Protect anywhere. See everything in 2.5K HDR. No power outlet or electrician needed.",
+      "image": "/assets/data/wyze-battery-cam-pro.png",
+      "badge": null,
+      "colors": [
+        { "name": "White", "image": "/assets/data/wyze-battery-cam-pro-white.png" },
+        { "name": "Black", "image": "/assets/data/wyze-battery-cam-pro-black.png" }
+      ],
+      "originalPrice": 89.98,
+      "salePrice": null,
+      "currency": "USD",
+      "defaultQuantity": 0
+    }
+  ],
+  "sensors": [
+    {
+      "id": "wyze-sense-motion",
+      "name": "Wyze Sense Motion Sensor",
+      "description": "Detect motion anywhere in your home.",
+      "image": "/assets/data/wyze-sense-motion.jpg",
+      "badge": null,
+      "colors": [],
+      "originalPrice": 29.99,
+      "salePrice": null,
+      "currency": "USD",
+      "defaultQuantity": 0
+    },
+    {
+      "id": "wyze-sense-hub",
+      "name": "Wyze Sense Hub (Required)",
+      "description": "Connects all your sensors to the app.",
+      "image": "/assets/data/wyze-sense-hub.jpg",
+      "badge": null,
+      "colors": [],
+      "originalPrice": 29.92,
+      "salePrice": 0,
+      "currency": "USD",
+      "defaultQuantity": 1,
+      "required": true
+    }
+  ],
+  "accessories": [
+    {
+      "id": "wyze-microsd-256",
+      "name": "Wyze MicroSD Card (256GB)",
+      "description": "Local video storage, no subscription required.",
+      "image": "/assets/data/wyze-microsd.jpg",
+      "badge": null,
+      "colors": [],
+      "originalPrice": 20.98,
+      "salePrice": null,
+      "currency": "USD",
+      "defaultQuantity": 0
+    }
+  ],
+  "plans": [
+    {
+      "id": "cam-unlimited",
+      "brand": "Wyze",
+      "name": "Cam Unlimited",
+      "originalPricePerMonth": 12.99,
+      "salePricePerMonth": 9.99,
+      "description": "Unlimited cloud storage for every camera."
+    }
+  ],
+  "shipping": {
+    "name": "Fast Shipping",
+    "originalPrice": 5.99,
+    "salePrice": 0
+  }
+}

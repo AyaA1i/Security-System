@@ -1,20 +1,21 @@
-import { Shield } from 'lucide-react'
-
-import { Button } from '@/components/ui/button'
+import { useEffect, useState } from "react"
+import { Configurator } from "@/components/Configurator"
+import type { SecuritySystemData } from "@/lib/types"
 
 function App() {
+  const [data, setData] = useState<SecuritySystemData | null>(null)
+
+  useEffect(() => {
+    fetch("/data/security-system.json")
+      .then((res) => res.json())
+      .then(setData)
+  }, [])
+
+  if (!data) return <div className="p-6 text-muted-foreground">Loading…</div>
+
   return (
-    <main className="flex min-h-screen items-center justify-center p-6">
-      <section className="w-full max-w-lg rounded-lg border bg-card p-8 text-card-foreground shadow-sm">
-        <div className="mb-6 flex items-center gap-3">
-          <Shield className="h-6 w-6" />
-          <h1 className="text-2xl font-semibold">Security System</h1>
-        </div>
-        <p className="mb-6 text-muted-foreground">
-          React + TypeScript project initialized with shadcn/ui.
-        </p>
-        <Button>Get Started</Button>
-      </section>
+    <main className="min-h-screen bg-background">
+      <Configurator data={data} />
     </main>
   )
 }
